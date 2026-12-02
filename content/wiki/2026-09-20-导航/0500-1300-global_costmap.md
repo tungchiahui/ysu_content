@@ -2,6 +2,7 @@
 title: "global_costmap（全局规划代价地图）"
 authors:
   - 董佳辉
+visibility: private
 ---
 
 ## global_costmap（全局规划代价地图）

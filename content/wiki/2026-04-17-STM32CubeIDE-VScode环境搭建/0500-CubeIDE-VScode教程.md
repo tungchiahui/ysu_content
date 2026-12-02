@@ -2,6 +2,7 @@
 title: "插件使用教程"
 authors:
   - 董佳辉
+visibility: public
 ---
 
 ### CubeMX安装FW

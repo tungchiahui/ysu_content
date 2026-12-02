@@ -2,6 +2,7 @@
 title: "rosbag2"
 authors:
   - 董佳辉
+visibility: private
 ---
 
 ## 基础概念

@@ -2,6 +2,7 @@
 title: "future、async、promise 与 packaged_task"
 authors:
   - 董佳辉
+visibility: public
 ---
 
 `std::thread` 很适合表达：

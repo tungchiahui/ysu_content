@@ -1,6 +1,7 @@
 ---
 title: "自瞄专题"
 authors: []
+visibility: public
 ---
 
 本专题整理自瞄开发所需的通用工具、视觉与控制基础。当前收录 15 篇通用教学，NoMachine 远程连接教程暂为待编写占位。

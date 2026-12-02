@@ -2,6 +2,7 @@
 title: "constexpr"
 authors:
   - 董佳辉
+visibility: public
 ---
 
 ## 本节解决什么问题

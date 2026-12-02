@@ -2,6 +2,7 @@
 title: "Moveit2工业机器人机械臂"
 authors:
   - 董佳辉
+visibility: public
 ---
 
 https://moveit.ros.org/

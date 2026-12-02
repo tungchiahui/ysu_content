@@ -2,6 +2,7 @@
 title: "semaphore、latch 与 barrier"
 authors:
   - 董佳辉
+visibility: public
 ---
 
 C++20 在：

@@ -2,6 +2,7 @@
 title: "Gezebo Classic"
 authors:
   - 董佳辉
+visibility: public
 ---
 
 ### Gazebo([Gazebo Classic](https://classic.gazebosim.org/))

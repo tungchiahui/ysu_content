@@ -2,6 +2,7 @@
 title: "jthread 与 stop_token"
 authors:
   - 董佳辉
+visibility: public
 ---
 
 C++20 提供了：

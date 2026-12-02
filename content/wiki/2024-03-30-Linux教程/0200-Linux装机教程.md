@@ -2,6 +2,7 @@
 title: "Linux装机教程"
 authors:
   - 董佳辉
+visibility: public
 ---
 
 ### 实体机（双系统，最推荐）

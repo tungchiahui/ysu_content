@@ -2,6 +2,7 @@
 title: "Webots仿真平台"
 authors:
   - 董佳辉
+visibility: public
 ---
 
 这个平台用来测运动学很舒服。

@@ -2,6 +2,7 @@
 title: "Gezebo仿真平台"
 authors:
   - 董佳辉
+visibility: public
 ---
 
 ### 简述

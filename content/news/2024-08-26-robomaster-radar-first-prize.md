@@ -1,6 +1,7 @@
 ---
 title: 燕鹰战队获 RoboMaster 2024 雷达一等奖
 authors: []
+visibility: public
 ---
 
 RoboMaster 组委会于 2024 年 8 月 26 日公布机甲大师超级对抗赛机器人竞技奖获奖名单。燕山大学燕鹰战队获得雷达项目一等奖。

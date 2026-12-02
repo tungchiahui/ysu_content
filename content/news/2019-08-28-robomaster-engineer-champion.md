@@ -1,6 +1,7 @@
 ---
 title: 燕鹰战队获 RoboMaster 2019 工程机器人单项赛全国特等奖
 authors: [陈子明]
+visibility: public
 ---
 
 在深圳举行的 RoboMaster 2019 总决赛中，燕山大学燕鹰战队获得工程机器人单项赛全国特等奖（全国冠军）和团体对抗赛全国三等奖。

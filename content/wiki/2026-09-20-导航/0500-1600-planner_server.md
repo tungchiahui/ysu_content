@@ -2,6 +2,7 @@
 title: "planner_server（Theta*全局路径规划）"
 authors:
   - 董佳辉
+visibility: private
 ---
 
 ## planner_server（Theta*全局路径规划）

@@ -2,6 +2,7 @@
 title: "pb_teleop_twist_joy_node（手柄输入与可替换控制入口）"
 authors:
   - 董佳辉
+visibility: private
 ---
 
 ## pb_teleop_twist_joy_node（手柄输入与可替换控制入口）

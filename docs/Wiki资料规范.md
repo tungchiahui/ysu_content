@@ -1,6 +1,6 @@
 # Wiki frontmatter 规范
 
-生效日期：2026-10-20。手写字段仅为 `title` 和 `authors`；教程首页与章节使用相同格式。
+手写字段为 `title`、可选的 `authors` 和 `visibility`。教程首页与章节使用相同格式。
 
 ## 基本格式
 
@@ -9,10 +9,13 @@
 title: "路径规划器"
 authors:
   - 董佳辉
+visibility: public
 ---
 ```
 
 `title` 必填，使用非空标题，不手动添加章节编号。`authors` 可选，使用姓名数组；一位或多位作者都采用列表格式。
+
+`visibility: public` 或省略该字段时，官网正文可直接阅读。`visibility: private` 保留目录标题和章节链接，使用看板口令解锁正文。首页和各章节分别设置，字段不会继承。GitHub 内容仓库和官网媒体文件保持公开。
 
 ```yaml
 authors:

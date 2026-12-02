@@ -2,6 +2,7 @@
 title: "Docker命令学习"
 authors:
   - 董佳辉
+visibility: public
 ---
 
 ### 参考文档

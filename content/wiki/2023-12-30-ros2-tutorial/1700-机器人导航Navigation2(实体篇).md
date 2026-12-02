@@ -2,6 +2,7 @@
 title: "机器人导航Navigation2(实体篇)"
 authors:
   - 董佳辉
+visibility: public
 ---
 
 ### 准备工作

@@ -2,6 +2,7 @@
 title: "Linux"
 authors:
   - 董佳辉
+visibility: public
 ---
 
 ### 环境介绍

@@ -1,6 +1,7 @@
 ---
 title: "工业相机、参数与 MVS/SDK 基础"
 authors: ["Cicada"]
+visibility: public
 ---
 
 > 本文根据 Hello World 视觉组的通用教学资料整理，保留原作者署名；已调整标题、编号、资源链接及原团队特定表述。

@@ -2,6 +2,7 @@
 title: "Docker直通"
 authors:
   - 董佳辉
+visibility: public
 ---
 
 ### USB直通

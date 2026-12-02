@@ -2,6 +2,7 @@
 title: "DockerHub换源"
 authors:
   - 董佳辉
+visibility: public
 ---
 
 ## 总览

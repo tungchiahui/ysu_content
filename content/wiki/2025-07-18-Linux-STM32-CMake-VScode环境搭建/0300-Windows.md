@@ -2,6 +2,7 @@
 title: "Windows"
 authors:
   - 董佳辉
+visibility: public
 ---
 
 ### 环境准备

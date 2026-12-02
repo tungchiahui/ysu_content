@@ -2,6 +2,7 @@
 title: "将Ign Gazebo迁移至Gz Sim"
 authors:
   - 董佳辉
+visibility: public
 ---
 
 ### 将Ign Gazebo迁移至Gz Sim

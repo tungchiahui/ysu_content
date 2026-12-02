@@ -2,6 +2,7 @@
 title: "read-update-write控制周期"
 authors:
   - 董佳辉
+visibility: public
 ---
 
 > read、update、write 的名字容易记，难点是调用线程、实际周期和时钟来源。

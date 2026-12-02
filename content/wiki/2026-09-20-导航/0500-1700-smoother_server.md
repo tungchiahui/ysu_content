@@ -2,6 +2,7 @@
 title: "smoother_server（全局路径平滑）"
 authors:
   - 董佳辉
+visibility: private
 ---
 
 ## smoother_server（全局路径平滑）

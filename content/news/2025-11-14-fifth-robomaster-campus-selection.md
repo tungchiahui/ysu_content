@@ -1,6 +1,7 @@
 ---
 title: 第五届 RoboMaster 校内选拔赛通知发布
 authors: []
+visibility: public
 ---
 
 2025 年 11 月，学校发布第五届 RoboMaster 校内选拔赛通知，面向在校本科生选拔燕鹰战队队员。比赛由创新创业教育与指导中心主办、机械工程学院承办。

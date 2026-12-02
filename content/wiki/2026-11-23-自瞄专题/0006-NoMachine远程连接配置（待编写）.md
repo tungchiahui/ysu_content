@@ -1,6 +1,7 @@
 ---
 title: "NoMachine 远程连接配置（待编写）"
 authors: []
+visibility: public
 ---
 
 > 本章为目录占位，正文尚未编写。

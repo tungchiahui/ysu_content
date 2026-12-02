@@ -2,6 +2,7 @@
 title: "可视化平台RVIZ2与URDF建模语言"
 authors:
   - 董佳辉
+visibility: public
 ---
 
 ### 可视化简介

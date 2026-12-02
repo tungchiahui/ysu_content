@@ -1,6 +1,7 @@
 ---
 title: "CMake 基础"
 authors: ["wcc什么时候能穿女仆装"]
+visibility: public
 ---
 
 > 本文根据 Hello World 视觉组的通用教学资料整理，保留原作者署名；已调整标题、编号、资源链接及原团队特定表述。

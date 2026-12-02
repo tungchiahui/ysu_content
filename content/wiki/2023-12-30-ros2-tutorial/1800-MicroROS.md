@@ -2,6 +2,7 @@
 title: "MicroROS"
 authors:
   - 董佳辉
+visibility: public
 ---
 
 https://micro.ros.org/

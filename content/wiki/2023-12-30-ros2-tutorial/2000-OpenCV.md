@@ -2,6 +2,7 @@
 title: "OpenCV"
 authors:
   - 董佳辉
+visibility: public
 ---
 
 ### CV_Bridge
