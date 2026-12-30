@@ -29,7 +29,7 @@ visibility: public
 
 每道编程题均须使用教程中的 **CMake + Ninja 工程模板**新建一个独立工程。请确保每个工程都能单独完成配置、编译和运行。
 
-- [CMake 工程模板教程](https://ysu.tungchiahui.cn/wiki/2023-10-05-cplusplus-jiao-xue/2200-cmake-gong-cheng-mu-ban)
+- [CMake 工程模板教程](/wiki/2023-10-05-cplusplus-jiao-xue/0100-c-kai-fa-huan-jing-da-jian-yu-ce-shi)
 - [CMake 工程模板源码](https://github.com/tungchiahui/CMake_Template)
 
 ## 四、提交规范
