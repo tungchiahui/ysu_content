@@ -51,6 +51,8 @@ visibility: public
 
 ## 五、提交方式
 
+如需了解如何安装 Git、提交代码并推送到远程仓库，请参阅 [Git 教程](/wiki/2023-12-29-git-jiao-xue)。
+
 1. 在本人的 GitHub 或 GitCode 账号下创建公开仓库。
 2. 按上述目录结构提交全部答案和工程，并确认仓库可公开访问。
 3. 打开[飞书考核提交表格](https://yxi9i6nvn3r.feishu.cn/sheets/YWjtsTDaihIAnVtOjVscm2DQngb)，将**仓库主页链接**填写到**「仓库链接」**列。
